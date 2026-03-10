@@ -1,0 +1,48 @@
+.user-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 24px 18px;
+    text-align: center;
+    box-shadow: 0 4px 10px gray;
+    transition: 0.2s;
+  }
+  
+  .user-card:hover {
+    transform: translateY(-4px);
+  }
+  
+  .user-card img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 16px;
+  }
+  
+  .user-card h3 {
+    margin: 0 0 14px;
+    font-size: 28px;
+    color: #111827;
+  }
+  
+  .user-card p {
+    margin: 8px 0;
+    font-size: 16px;
+    color: #374151;
+  }
+  
+  .user-card button {
+    margin-top: 16px;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 10px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  
+  .user-card button:hover {
+    background: #1d4ed8;
+  }

@@ -1,0 +1,10 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f5f5f5;
+  }
+  
+  input {
+    margin: 10px;
+    padding: 8px;
+  }

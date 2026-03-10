@@ -1,0 +1,16 @@
+.header {
+    background: #222;
+    color: white;
+    padding: 15px;
+  }
+  
+  .header__container {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .header a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+  }
